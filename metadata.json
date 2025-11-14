@@ -1,0 +1,5 @@
+{
+  "name": "Wolf App",
+  "description": "A functional MVP of a web platform that allows creators and info-producers to quickly build, customize, and publish apps (PWAs) without programming. This interface represents the creator's dashboard for building an app.",
+  "requestFramePermissions": []
+}
